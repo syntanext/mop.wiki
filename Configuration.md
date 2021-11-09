@@ -1,9 +1,6 @@
 **MOP** has two files
 > **mop.php** and configuration file **mopconfig.php**.
 
-FROM version 2 and after **MOP** has four files
-> **mop.php**, **mop.php** and configuration file **mopconfig.php**, mopconfig.php
-
  these files must be place in the same directory.
 > The main file is independent which means it can work without the config file.
 
