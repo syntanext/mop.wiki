@@ -16,17 +16,11 @@ If you like to change the connection driver on the run without editing the setti
 ```php
 $connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
 
-//from version 2 and after
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli')
-
 //this will override the default setting and connect using mysqli
 ```
 **OR**
 ```php
 $connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
-
-//from version 2 and after
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo')
 
 //this will override the default setting and connect using pdo
 ```
@@ -384,7 +378,7 @@ $connect->get_column('name');
 Running multiple query has become easy..
 > It only support by **MYSQLI** connection only.
 
-> As from version 2.1.0 it now supported by both **MYSQLI** and **PDO** connection
+> supported by both **MYSQLI** and **PDO** connection
 
 > It does not support query with bind parameter.
 
