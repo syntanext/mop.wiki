@@ -9,8 +9,6 @@
 // Class
 new mysql\mop();
 
-//version 2 and after
-new mysql\mop();
 ```
 
 > **Argument:** support 3 or 4 arguments.(counting from 0 position)
@@ -353,9 +351,7 @@ $firstconnection->change_all('new host name', 'new username', 'new password', 'd
 
 > **Argument order:** ALL QUERY.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [Multi query](https://github.com/Bringittocode/mop/wiki/usage#multi-query).
 
@@ -380,9 +376,7 @@ $firstconnection->multi_query($query);
 
 > **Argument order:** QUERY INDEX, COLUMN INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [Multiple query Get column](https://github.com/Bringittocode/mop/wiki/usage#multi-get-column).
 
@@ -410,9 +404,7 @@ $firstconnection->get_column($queryIndex,$index);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [multi csv](https://github.com/Bringittocode/mop/wiki/usage#multi-csv).
 
@@ -437,9 +429,7 @@ $firstconnection->multi_csv($queryIndex);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [multi csv with header](https://github.com/Bringittocode/mop/wiki/usage#multi-csv-header).
 
@@ -464,9 +454,7 @@ $firstconnection->multi_csv_header($queryIndex);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [multi header row](https://github.com/Bringittocode/mop/wiki/usage#multi-header-row).
 
@@ -493,9 +481,7 @@ $firstconnection->multi_header_row($queryIndex);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [Multi insert id](https://github.com/Bringittocode/mop/wiki/usage#multi-insert-id).
 
@@ -521,9 +507,7 @@ $firstconnection->multi_insert_id(1);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI and PDO connection only.
 
 > **Documentation:** [Multi num of rows](https://github.com/Bringittocode/mop/wiki/usage#multi-num-of-rows).
 
