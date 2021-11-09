@@ -19,7 +19,7 @@ new mysql\mop();
 
 > **Argument order:** Database address, Database username, Database password, Database name, driver(optional) pdo or mysqli.
 
-> **Documentation:** [Connection](https://github.com/Bringittocode/mysql/wiki/usage#connecting).
+> **Documentation:** [Connection](https://github.com/Bringittocode/mop/wiki/usage#connecting).
 
 > **Usage:**
 
@@ -49,7 +49,7 @@ $firstconnection = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli'
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Query](https://github.com/Bringittocode/mysql/wiki/usage#query).
+> **Documentation:** [Query](https://github.com/Bringittocode/mop/wiki/usage#query).
 
 > **Usage:**
 
@@ -76,7 +76,7 @@ $firstconnection->query($query);
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Bind parameter](https://github.com/Bringittocode/mysql/wiki/usage#bind-parameter).
+> **Documentation:** [Bind parameter](https://github.com/Bringittocode/mop/wiki/usage#bind-parameter).
 
 > **Usage:**
 
@@ -113,7 +113,7 @@ $firstconnection->param(2,$name);
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [RUN](https://github.com/Bringittocode/mysql/wiki/usage#run-a-query).
+> **Documentation:** [RUN](https://github.com/Bringittocode/mop/wiki/usage#run-a-query).
 
 > **Usage:**
 
@@ -136,7 +136,7 @@ $firstconnection->run();
 
 > **Support:** PDO connection only.
 
-> **Documentation:** [Array binding](https://github.com/Bringittocode/mysql/wiki/usage#array-binding), [Object binding](https://github.com/Bringittocode/mysql/wiki/usage#object-binding)
+> **Documentation:** [Array binding](https://github.com/Bringittocode/mop/wiki/usage#array-binding), [Object binding](https://github.com/Bringittocode/mop/wiki/usage#object-binding)
 
 > **Usage:**
 
@@ -167,7 +167,7 @@ $firstconnection->run_all($objectname);
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Add query](https://github.com/Bringittocode/mysql/wiki/usage#add-query).
+> **Documentation:** [Add query](https://github.com/Bringittocode/mop/wiki/usage#add-query).
 
 > **Usage:**
 
@@ -193,7 +193,7 @@ $firstconnection->add_query($query);
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Get column](https://github.com/Bringittocode/mysql/wiki/usage#get-column).
+> **Documentation:** [Get column](https://github.com/Bringittocode/mop/wiki/usage#get-column).
 
 > **Usage:**
 
@@ -216,7 +216,7 @@ $firstconnection->get_column($index); //array is return
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Reconnect](https://github.com/Bringittocode/mysql/wiki/usage#reconnect).
+> **Documentation:** [Reconnect](https://github.com/Bringittocode/mop/wiki/usage#reconnect).
 
 Connection will be close and reconnect.
 
@@ -235,7 +235,7 @@ Connection will be close and reconnect.
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [change database](https://github.com/Bringittocode/mysql/wiki/usage#change-database).
+> **Documentation:** [change database](https://github.com/Bringittocode/mop/wiki/usage#change-database).
 
 > **Usage:**
 
@@ -259,7 +259,7 @@ $firstconnection->change_db('new database name');
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [change host](https://github.com/Bringittocode/mysql/wiki/usage#change-host).
+> **Documentation:** [change host](https://github.com/Bringittocode/mop/wiki/usage#change-host).
 
 > **Usage:**
 
@@ -283,7 +283,7 @@ $firstconnection->change_host('new host name');
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [change password](https://github.com/Bringittocode/mysql/wiki/usage#change-password).
+> **Documentation:** [change password](https://github.com/Bringittocode/mop/wiki/usage#change-password).
 
 > **Usage:**
 
@@ -307,7 +307,7 @@ $firstconnection->change_password('new password');
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [change username](https://github.com/Bringittocode/mysql/wiki/usage#change-username).
+> **Documentation:** [change username](https://github.com/Bringittocode/mop/wiki/usage#change-username).
 
 > **Usage:**
 
@@ -331,7 +331,7 @@ $firstconnection->change_db('new username');
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [change all information](https://github.com/Bringittocode/mysql/wiki/usage#change-all).
+> **Documentation:** [change all information](https://github.com/Bringittocode/mop/wiki/usage#change-all).
 
 > **Usage:**
 
@@ -357,7 +357,7 @@ $firstconnection->change_all('new host name', 'new username', 'new password', 'd
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi query](https://github.com/Bringittocode/mysql/wiki/usage#multi-query).
+> **Documentation:** [Multi query](https://github.com/Bringittocode/mop/wiki/usage#multi-query).
 
 > **Usage:**
 
@@ -384,7 +384,7 @@ $firstconnection->multi_query($query);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multiple query Get column](https://github.com/Bringittocode/mysql/wiki/usage#multi-get-column).
+> **Documentation:** [Multiple query Get column](https://github.com/Bringittocode/mop/wiki/usage#multi-get-column).
 
 > **Usage:**
 
@@ -414,7 +414,7 @@ $firstconnection->get_column($queryIndex,$index);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [multi csv](https://github.com/Bringittocode/mysql/wiki/usage#multi-csv).
+> **Documentation:** [multi csv](https://github.com/Bringittocode/mop/wiki/usage#multi-csv).
 
 > **Usage:**
 
@@ -441,7 +441,7 @@ $firstconnection->multi_csv($queryIndex);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [multi csv with header](https://github.com/Bringittocode/mysql/wiki/usage#multi-csv-header).
+> **Documentation:** [multi csv with header](https://github.com/Bringittocode/mop/wiki/usage#multi-csv-header).
 
 > **Usage:**
 
@@ -468,7 +468,7 @@ $firstconnection->multi_csv_header($queryIndex);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [multi header row](https://github.com/Bringittocode/mysql/wiki/usage#multi-header-row).
+> **Documentation:** [multi header row](https://github.com/Bringittocode/mop/wiki/usage#multi-header-row).
 
 > **Usage:**
 
@@ -497,7 +497,7 @@ $firstconnection->multi_header_row($queryIndex);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi insert id](https://github.com/Bringittocode/mysql/wiki/usage#multi-insert-id).
+> **Documentation:** [Multi insert id](https://github.com/Bringittocode/mop/wiki/usage#multi-insert-id).
 
 > **Usage:**
 
@@ -525,7 +525,7 @@ $firstconnection->multi_insert_id(1);
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi num of rows](https://github.com/Bringittocode/mysql/wiki/usage#multi-num-of-rows).
+> **Documentation:** [Multi num of rows](https://github.com/Bringittocode/mop/wiki/usage#multi-num-of-rows).
 
 > **Usage:**
 
@@ -547,7 +547,7 @@ $firstconnection->multi_num_of_rows(0);
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [free results](https://github.com/Bringittocode/mysql/wiki/usage#free-results).
+> **Documentation:** [free results](https://github.com/Bringittocode/mop/wiki/usage#free-results).
 
 > **Usage:**
 
@@ -572,7 +572,7 @@ $firstconnection->free_results();
 
 > **Support:** MYSQLI connection only.
 
-> **Documentation:** [log warning](https://github.com/Bringittocode/mysql/wiki/usage#log-warning).
+> **Documentation:** [log warning](https://github.com/Bringittocode/mop/wiki/usage#log-warning).
 
 > **Usage:**
 
@@ -596,7 +596,7 @@ $firstconnection->log_warning(true);
 
 > **Support:** MYSQLI  and PDO connection.
 
-> **Documentation:** [close connection](https://github.com/Bringittocode/mysql/wiki/usage#close).
+> **Documentation:** [close connection](https://github.com/Bringittocode/mop/wiki/usage#close).
 
 > **Usage:**
 
@@ -620,7 +620,7 @@ $firstconnection->close();
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [csv](https://github.com/Bringittocode/mysql/wiki/usage#csv).
+> **Documentation:** [csv](https://github.com/Bringittocode/mop/wiki/usage#csv).
 
 > **Usage:**
 
@@ -642,7 +642,7 @@ $firstconnection->csv;
 
 > **Argument order:** IS_STRING, CSV FILE OR STING, TABLE NAME, COLUMN ORDER (optional), HAS HEADER (optional).
 
-> **Documentation:** [import csv](https://github.com/Bringittocode/mysql/wiki/usage#import-csv).
+> **Documentation:** [import csv](https://github.com/Bringittocode/mop/wiki/usage#import-csv).
 
 > **Usage:**
 
@@ -665,7 +665,7 @@ $firstconnection->import_csv(false, 'path/to/csv/file', 'table_name', $column_or
 
 > **Argument order:** INSERT TYPE, SEPERATOR, ENCLOSURE.
 
-> **Documentation:** [import csv settings](https://github.com/Bringittocode/mysql/wiki/usage#import-csv-settings).
+> **Documentation:** [import csv settings](https://github.com/Bringittocode/mop/wiki/usage#import-csv-settings).
 
 > **Usage:**
 ```php
@@ -682,7 +682,7 @@ $firstconnection->import_csv_settings('update', ',', '"');
 ```
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [import csv number of rows](https://github.com/Bringittocode/mysql/wiki/usage#import-csv-num-of-rows).
+> **Documentation:** [import csv number of rows](https://github.com/Bringittocode/mop/wiki/usage#import-csv-num-of-rows).
 
 > **Usage:**
 ```php
@@ -703,7 +703,7 @@ $firstconnection->import_csv_num_of_rows;
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi csv](https://github.com/Bringittocode/mysql/wiki/usage#multi-csv).
+> **Documentation:** [Multi csv](https://github.com/Bringittocode/mop/wiki/usage#multi-csv).
 
 > **Usage:**
 
@@ -725,7 +725,7 @@ $firstconnection->multi_csv;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [csv header](https://github.com/Bringittocode/mysql/wiki/usage#csv-header).
+> **Documentation:** [csv header](https://github.com/Bringittocode/mop/wiki/usage#csv-header).
 
 > **Usage:**
 
@@ -747,7 +747,7 @@ $firstconnection->csv_header;
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi csv header](https://github.com/Bringittocode/mysql/wiki/usage#multi-csv-header).
+> **Documentation:** [Multi csv header](https://github.com/Bringittocode/mop/wiki/usage#multi-csv-header).
 
 > **Usage:**
 
@@ -769,7 +769,7 @@ $firstconnection->multi_csv_header;
 
 > **Support:** MYSQL and PDO connection.
 
-> **Documentation:** [header row](https://github.com/Bringittocode/mysql/wiki/usage#header-row).
+> **Documentation:** [header row](https://github.com/Bringittocode/mop/wiki/usage#header-row).
 
 > **Usage:**
 
@@ -791,7 +791,7 @@ $firstconnection->header_row;
 
 > As from version 2.1.0 ... It now support MYSQLI and PDO connection.
 
-> **Documentation:** [Multi header row](https://github.com/Bringittocode/mysql/wiki/usage#multi-header-row-all).
+> **Documentation:** [Multi header row](https://github.com/Bringittocode/mop/wiki/usage#multi-header-row-all).
 
 > **Usage:**
 
@@ -813,7 +813,7 @@ $firstconnection->multi_header_row;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [error](https://github.com/Bringittocode/mysql/wiki/usage#error).
+> **Documentation:** [error](https://github.com/Bringittocode/mop/wiki/usage#error).
 
 > **Usage:**
 
@@ -833,7 +833,7 @@ $firstconnection->error;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [error message](https://github.com/Bringittocode/mysql/wiki/usage#error-message).
+> **Documentation:** [error message](https://github.com/Bringittocode/mop/wiki/usage#error-message).
 
 > **Usage:**
 
@@ -853,7 +853,7 @@ $firstconnection->error_message;
 
 > **Support:** MYSQLI connection only and is NOT supported by multi query.
 
-> **Documentation:** [warning](https://github.com/Bringittocode/mysql/wiki/usage#warning).
+> **Documentation:** [warning](https://github.com/Bringittocode/mop/wiki/usage#warning).
 
 > **Usage:**
 
@@ -873,7 +873,7 @@ $firstconnection->warning;
 
 > **Support:** MYSQLI connection only and NOT supported by multi query.
 
-> **Documentation:** [warning error number](https://github.com/Bringittocode/mysql/wiki/usage#warning).
+> **Documentation:** [warning error number](https://github.com/Bringittocode/mop/wiki/usage#warning).
 
 > **Usage:**
 
@@ -893,7 +893,7 @@ $firstconnection->num_of_warnings;
 
 > **Support:** MYSQLI connection only and NOT supported by multi query.
 
-> **Documentation:** [warning error number](https://github.com/Bringittocode/mysql/wiki/usage#warning).
+> **Documentation:** [warning error number](https://github.com/Bringittocode/mop/wiki/usage#warning).
 
 > **Usage:**
 
@@ -914,7 +914,7 @@ $firstconnection->warning_errno;
 
 > **Support:** MYSQLI connection only and NOT supported by multi query.
 
-> **Documentation:** [warning message](https://github.com/Bringittocode/mysql/wiki/usage#warning).
+> **Documentation:** [warning message](https://github.com/Bringittocode/mop/wiki/usage#warning).
 
 > **Usage:**
 
@@ -935,7 +935,7 @@ $firstconnection->warning_message;
 
 > **Support:** MYSQLI connection only and NOT supported by multi query.
 
-> **Documentation:** [warning sqlstate](https://github.com/Bringittocode/mysql/wiki/usage#warning).
+> **Documentation:** [warning sqlstate](https://github.com/Bringittocode/mop/wiki/usage#warning).
 
 > **Usage:**
 
@@ -956,7 +956,7 @@ $firstconnection->warning_sqlstate;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Number of rows](https://github.com/Bringittocode/mysql/wiki/usage#number-of-rows).
+> **Documentation:** [Number of rows](https://github.com/Bringittocode/mop/wiki/usage#number-of-rows).
 
 > **Usage:**
 
@@ -976,7 +976,7 @@ $firstconnection->num_of_rows;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [Last Insert id](https://github.com/Bringittocode/mysql/wiki/usage#last-insert-id).
+> **Documentation:** [Last Insert id](https://github.com/Bringittocode/mop/wiki/usage#last-insert-id).
 
 > **Usage:**
 
@@ -996,7 +996,7 @@ $firstconnection->insert_id;
 
 > **Support:** MYSQLI and PDO connection.
 
-> **Documentation:** [connect](https://github.com/Bringittocode/mysql/wiki/usage#connect).
+> **Documentation:** [connect](https://github.com/Bringittocode/mop/wiki/usage#connect).
 
 > **Usage:**
 
@@ -1009,6 +1009,6 @@ $newconnect->connect;
 ## Procedure inside multiple query
 
 
-> **Documentation:** [procedure in multi query](https://github.com/Bringittocode/mysql/wiki/usage#procedure-in-multiple-query).
+> **Documentation:** [procedure in multi query](https://github.com/Bringittocode/mop/wiki/usage#procedure-in-multiple-query).
 
 ***
