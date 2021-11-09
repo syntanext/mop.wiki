@@ -1,7 +1,7 @@
 # **USAGE**
 I strongly recommend reading from the beginning to the end for the first time, as you will able to know which method is perfect for you. and security issue.
 ## connecting
-You can connect in 3 ways.... in your [**mopconfig.php**](https://github.com/Bringittocode/mysql/wiki/configuration) or **mopconfig.php** when using version 2 or after, change the default driver to your preferred driver.
+You can connect in 3 ways.... in your [**mopconfig.php**](https://github.com/Bringittocode/mop/wiki/configuration) or **mopconfig.php** when using version 2 or after, change the default driver to your preferred driver.
 **SUPPORTED DRIVER ARE**
 > mysqli and pdo
 
@@ -764,7 +764,7 @@ $connect->close(); //close the connection.
 
 ## Error
 You can check for error at at time, there is no different property for checking different error just one property. that makes it easy to use.
-> if [display error](https://github.com/Bringittocode/mysql/wiki/configuration#display-erro) is set to true an error that occur will result to fatal error
+> if [display error](https://github.com/Bringittocode/mop/wiki/configuration#display-erro) is set to true an error that occur will result to fatal error
 
 > If display error is set to false but you try to get column that does not exist. a fatal error will still occur.
 ```php
@@ -860,7 +860,7 @@ else
 Check and get mysql warning
 > It only support by mysqli
 
-> [Log warning](https://github.com/Bringittocode/mysql/wiki/configuration#log-warning) must be set to true to see any warning. or on the run [Log warning](#log-warning)
+> [Log warning](https://github.com/Bringittocode/mop/wiki/configuration#log-warning) must be set to true to see any warning. or on the run [Log warning](#log-warning)
 
 > you can check for warning of a query at any time.
 ```php
@@ -986,4 +986,13 @@ $mysqli->excute();
 // then get your result your way.
 
 // also remember to close the connection your way
+```
+
+> Also can be use for mysqli real escape string
+```php
+$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
+
+$myway = $connect->connect;
+
+$data = mysqli_real_escape_string($myway, $_POST['data']);
 ```
