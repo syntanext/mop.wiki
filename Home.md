@@ -4,9 +4,6 @@
 
 * [Installation](https://github.com/Bringittocode/mysql/wiki/installation)
 
-## Upgrading
-
-* [from version 1 to version 2](https://github.com/Bringittocode/mysql/wiki/upgrade#V1-to-V2)
 ## Configuration
   * [Log warning](https://github.com/Bringittocode/mysql/wiki/configuration#log-warning)
   * [display error](https://github.com/Bringittocode/mysql/wiki/configuration#display-error)
