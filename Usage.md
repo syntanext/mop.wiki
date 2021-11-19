@@ -9,8 +9,6 @@ now connection can be made using your preferred driver
 ```php
 $connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
 
-//from version 2 and after
-$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
 ```
 If you like to change the connection driver on the run without editing the settings then you can do this
 ```php
