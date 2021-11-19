@@ -7,7 +7,7 @@
 
 ```php
 // Class
-new mysql\mop();
+new Mysql\mop();
 
 ```
 
@@ -23,13 +23,13 @@ new mysql\mop();
 
 ```php
 //connect using default setting in mopconfig.php
-$firstconnection = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
+$firstconnection = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
     
 // OR connect to pdo
-$firstconnection = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
+$firstconnection = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
     
 //OR connect to mysqli
-$firstconnection = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
+$firstconnection = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
 ```
 
 ## Query
@@ -43,7 +43,7 @@ $firstconnection = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli'
 
 > **Argument type:** string.
 
-> **Argument order:** none.
+> **Argument order:** QUERY.
 
 > **Support:** MYSQLI and PDO connection.
 
@@ -187,7 +187,7 @@ $firstconnection->add_query($query);
 
 > **Argument type:** string or integer.
 
-> **Argument order:** COLUMN INDEX.
+> **Argument order:** COLUMN NAME OR COLUMN INDEX.
 
 > **Support:** MYSQLI and PDO connection.
 
@@ -216,6 +216,11 @@ $firstconnection->get_column($index); //array is return
 
 > **Documentation:** [Reconnect](https://github.com/Bringittocode/mop/wiki/usage#reconnect).
 
+> **Usage:**
+```php
+$firstconnection->reconnect();
+       
+```
 Connection will be close and reconnect.
 
 
@@ -238,9 +243,10 @@ Connection will be close and reconnect.
 > **Usage:**
 
 ```php
-
+//When changing database information, connection automatically close.
 $firstconnection->change_db('new database name');
-       
+$firstconnection->reconnect();
+//You can change multiple information before reconnecting
 ```
 
 ## Change host
@@ -262,9 +268,10 @@ $firstconnection->change_db('new database name');
 > **Usage:**
 
 ```php
-
+//When changing database information, connection automatically close.
 $firstconnection->change_host('new host name');
-       
+$firstconnection->reconnect();
+//You can change multiple information before reconnecting
 ```
 
 ## Change password
@@ -286,9 +293,10 @@ $firstconnection->change_host('new host name');
 > **Usage:**
 
 ```php
-
+//When changing database information, connection automatically close.
 $firstconnection->change_password('new password');
-       
+$firstconnection->reconnect();
+//You can change multiple information before reconnecting 
 ```
 
 ## Change username
@@ -310,9 +318,10 @@ $firstconnection->change_password('new password');
 > **Usage:**
 
 ```php
-
+//When changing database information, connection automatically close.
 $firstconnection->change_db('new username');
-       
+$firstconnection->reconnect();
+//You can change multiple information before reconnecting
 ```
 
 ## Change all information
@@ -334,9 +343,10 @@ $firstconnection->change_db('new username');
 > **Usage:**
 
 ```php
-
+//When changing database information, connection automatically close.
 $firstconnection->change_all('new host name', 'new username', 'new password', 'database name');
-       
+$firstconnection->reconnect();
+//You can change multiple information before reconnecting 
 ```
 
 ## Multiple query
@@ -351,7 +361,7 @@ $firstconnection->change_all('new host name', 'new username', 'new password', 'd
 
 > **Argument order:** ALL QUERY.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [Multi query](https://github.com/Bringittocode/mop/wiki/usage#multi-query).
 
@@ -372,11 +382,11 @@ $firstconnection->multi_query($query);
 ```
 > **Argument:** support 2 argument.
 
-> **Argument type:** string or integer.
+> **Argument type:** integer, string or integer.
 
 > **Argument order:** QUERY INDEX, COLUMN INDEX.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [Multiple query Get column](https://github.com/Bringittocode/mop/wiki/usage#multi-get-column).
 
@@ -388,7 +398,7 @@ $name = 'name';
 $index = 3;
 $queryIndex = 1; // Query index in multi_query() method
 $firstconnection->multi_get_column($queryIndex,$name);
-$firstconnection->get_column($queryIndex,$index);
+$firstconnection->multi_get_column($queryIndex,$index);
        
 ```
 
@@ -404,7 +414,7 @@ $firstconnection->get_column($queryIndex,$index);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [multi csv](https://github.com/Bringittocode/mop/wiki/usage#multi-csv).
 
@@ -429,7 +439,7 @@ $firstconnection->multi_csv($queryIndex);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [multi csv with header](https://github.com/Bringittocode/mop/wiki/usage#multi-csv-header).
 
@@ -481,7 +491,7 @@ $firstconnection->multi_header_row($queryIndex);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [Multi insert id](https://github.com/Bringittocode/mop/wiki/usage#multi-insert-id).
 
@@ -507,7 +517,7 @@ $firstconnection->multi_insert_id(1);
 
 > **Argument order:** QUERY INDEX.
 
-> **Support:** MYSQLI and PDO connection only.
+> **Support:** MYSQLI and PDO connection.
 
 > **Documentation:** [Multi num of rows](https://github.com/Bringittocode/mop/wiki/usage#multi-num-of-rows).
 
@@ -683,9 +693,7 @@ $firstconnection->import_csv_num_of_rows;
 ```
 > **Type:** array.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI  and PDO connection.
 
 > **Documentation:** [Multi csv](https://github.com/Bringittocode/mop/wiki/usage#multi-csv).
 
@@ -727,9 +735,7 @@ $firstconnection->csv_header;
 ```
 > **Type:** array.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI  and PDO connection.
 
 > **Documentation:** [Multi csv header](https://github.com/Bringittocode/mop/wiki/usage#multi-csv-header).
 
@@ -771,9 +777,7 @@ $firstconnection->header_row;
 ```
 > **Type:** array.
 
-> **Support:** MYSQLI connection only.
-
-> As from version 2.1.0 ... It now support MYSQLI and PDO connection.
+> **Support:** MYSQLI  and PDO connection.
 
 > **Documentation:** [Multi header row](https://github.com/Bringittocode/mop/wiki/usage#multi-header-row-all).
 
