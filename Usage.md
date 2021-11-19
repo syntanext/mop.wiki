@@ -7,20 +7,20 @@ You can connect in 3 ways.... in your [**mopconfig.php**](https://github.com/Bri
 
 now connection can be made using your preferred driver
 ```php
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
+$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
 
 //from version 2 and after
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
+$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME)
 ```
 If you like to change the connection driver on the run without editing the settings then you can do this
 ```php
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
+$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
 
 //this will override the default setting and connect using mysqli
 ```
 **OR**
 ```php
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
+$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
 
 //this will override the default setting and connect using pdo
 ```
