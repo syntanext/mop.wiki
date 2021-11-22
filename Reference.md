@@ -530,8 +530,53 @@ $firstconnection->multi_query($query);
 $firstconnection->multi_num_of_rows(0);
        
 ```
+## Display error
 
-## Fresults
+```php
+// Method
+->display_error()
+```
+> **Argument:** 1 argument.
+
+> **Argument type:** boolean.
+
+> **Support:** MYSQLI and PDO connection.
+
+> **Documentation:** [display error](https://github.com/Bringittocode/mop/wiki/usage#display-error).
+
+> **Usage:**
+
+```php
+//offing displaying of error
+$firstconnection->display_error(false);
+       
+```
+
+## Driver
+
+```php
+// Method
+->driver()
+```
+> **Argument:** 1 argument.
+
+> **Argument type:** string.
+
+> **Argument option:** MYSQLI or PDO.
+
+> **Support:** MYSQLI and PDO connection.
+
+> **Documentation:** [display](https://github.com/Bringittocode/mop/wiki/usage#driver).
+
+> **Usage:**
+
+```php
+//offing displaying of error
+$firstconnection->driver('PDO');
+       
+```
+
+## Free results
 
 ```php
 // Method
