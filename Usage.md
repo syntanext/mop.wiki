@@ -376,6 +376,7 @@ $connect->get_column('name');
 ```
 
 ## Multi query
+
 Running multiple query has become easy..
 
 > supported by both **MYSQLI** and **PDO** connection
