@@ -1,9 +1,6 @@
 **MOP** has two files
 > **mop.php** and configuration file **mopconfig.php**.
 
-FROM version 2 and after **MOP** has four files
-> **mop.php**, **mop.php** and configuration file **mopconfig.php**, mopconfig.php
-
  these files must be place in the same directory.
 > The main file is independent which means it can work without the config file.
 
@@ -32,13 +29,13 @@ setting it to **false** means any error that occur will remain invisible until y
 # Driver
 There settings is use to connect to **MYSQLI** or **PDO** automatically without specifying 
 ```php
-$connect = new mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
+$connect = new Mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
 ```
 
 or specify if you wish
 ```php
-$connect = new mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
+$connect = new Mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'mysqli');
 ```
 ```php
-$connect = new mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
+$connect = new Mysql/mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME,'pdo');
 ```

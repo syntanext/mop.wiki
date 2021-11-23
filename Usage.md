@@ -1,7 +1,7 @@
 # **USAGE**
-I strongly recommend reading from the beginning to the end for the first time, as you will able to know which method is perfect for you. and security issue.
+I strongly recommend reading from the beginning to the end for the first time, as you will able to know which method is perfect for you.
 ## connecting
-You can connect in 3 ways.... in your [**mopconfig.php**](https://github.com/Bringittocode/mop/wiki/configuration) or **mopconfig.php** when using version 2 or after, change the default driver to your preferred driver.
+You can connect in 3 ways.... in your [**mopconfig.php**](https://github.com/Bringittocode/mop/wiki/configuration), change the default driver to your preferred driver.
 **SUPPORTED DRIVER ARE**
 > mysqli and pdo
 
@@ -564,7 +564,71 @@ $connect->add_query($query2);
 // If there is any warning from mysql then you can check if there is.
 ```
 [warning](#warning)...[warning error number](#warning-error-number)... [warning message](#warning-message)... [warning sqlstate](#warning-sqlstate)
-[number of warning)(#num-of-warning)
+[number of warning](#num-of-warning)
+
+## Display error
+Change the state of displaying of error on the run
+```php
+// FATAL ERROR WILL OCCUR
+$query = "SELECT name FROM invalid_table";
+
+$connect->query($query);
+
+$connect->run();
+
+$connect->display_error(false);
+
+// ERROR WILL REMAIN HIDDEN UNTIL YOU CHECK
+$query = "SELECT name FROM invalid_table";
+
+$connect->query($query);
+
+$connect->run();
+
+$column = $connect->get_column(0); // an array is return.
+
+for($i=0, $i<lenght($column), $i++)
+{
+  echo $column[$i];
+}
+
+```
+
+## Driver
+Change the driver use on the run on the run
+```php
+$query = "SELECT `name` FROM `table` WHERE id = ?";
+
+$connect->query($query);
+
+$id = 3;
+
+//using MYSQLI method of biding
+$connect->param('s',$id);
+
+$connect->run();
+
+$connect->driver('pdo');
+
+$query = "SELECT `name` FROM `table` WHERE id = ?";
+
+$connect->query($query);
+
+$id = 3;
+
+//using PDO method of biding
+$connect->param(1,$id);
+
+$connect->run();
+
+$column = $connect->get_column(0); // an array is return.
+
+for($i=0, $i<lenght($column), $i++)
+{
+  echo $column[$i];
+}
+
+```
 
 ## Close
 close the database connection when you are done...it is the same for both mysqli or pdo
@@ -756,11 +820,11 @@ $connect->close(); //close the connection.
 
 ## Error
 You can check for error at at time, there is no different property for checking different error just one property. that makes it easy to use.
-> if [display error](https://github.com/Bringittocode/mop/wiki/configuration#display-erro) is set to true an error that occur will result to fatal error
+> if [display error](https://github.com/Bringittocode/mop/wiki/configuration#display-error) is set to true an error that occur will result to fatal error
 
 > If display error is set to false but you try to get column that does not exist. a fatal error will still occur.
 ```php
-$connect = new mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
+$connect = new Mysql\mop($DB_ADDRESS,$DB_USER,$DB_PASS,$DB_NAME);
 
 if($connect->error)
 {

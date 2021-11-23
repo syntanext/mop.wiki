@@ -1,7 +1,6 @@
 # **MOP DOCUMENTATION** website version
 
 ## Installation
-
 * [Installation](https://github.com/Bringittocode/mop/wiki/installation)
 
 ## Configuration
