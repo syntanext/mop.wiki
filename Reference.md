@@ -530,6 +530,7 @@ $firstconnection->multi_query($query);
 $firstconnection->multi_num_of_rows(0);
        
 ```
+
 ## Display error
 
 ```php

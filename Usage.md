@@ -117,6 +117,7 @@ $connect->param(:id,$id);
 
 $connect->run();
 ```
+
 ## Array binding
 This is the 3rd way of binding in PDO, when using this method you don't need [param](#bind-parameter) and [run](#run-a-query) method.
 
@@ -142,6 +143,7 @@ $data = array('id' => 4,'token' => 'hdjssd'); // array key must match placeholde
 $connect->run_all($data);
 // this will run automatically and get you your result.
 ```
+
 ## Object binding
 This is the 4th way of binding in PDO, when using this method you **don't** need [param](#bind-parameter) and [run](#run-a-query) method.
 
@@ -210,6 +212,7 @@ $connect->run();
 //get the result
 
 ```
+
 ## Get column
 You can get any column of any result as long as the query return a result. It support both column name and index.
 **NOTE** 
@@ -374,7 +377,6 @@ $connect->get_column('name');
 
 ## Multi query
 Running multiple query has become easy..
-> It only support by **MYSQLI** connection only.
 
 > supported by both **MYSQLI** and **PDO** connection
 
